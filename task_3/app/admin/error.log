@@ -1,0 +1,18 @@
+20-10-2026 17:58:59 - could not find driver in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+20-10-2026 17:58:59 - could not find driver in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+20-10-2026 17:59:14 - could not find driver in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+20-10-2026 17:59:14 - could not find driver in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+21-10-2026 08:39:59 - could not find driver in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+21-10-2026 08:39:59 - could not find driver in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+21-10-2026 08:42:52 - SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+21-10-2026 08:42:52 - SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+21-10-2026 08:43:30 - SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+21-10-2026 08:43:30 - SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO) in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:17
+24-10-2026 07:28:33 - syntax error, unexpected token "public", expecting end of file in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:46
+24-10-2026 07:28:33 - syntax error, unexpected token "public", expecting end of file in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:46
+24-10-2026 07:28:34 - syntax error, unexpected token "public", expecting end of file in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:46
+24-10-2026 07:28:34 - syntax error, unexpected token "public", expecting end of file in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:46
+24-10-2026 07:28:39 - syntax error, unexpected token "public", expecting end of file in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:46
+24-10-2026 07:28:39 - syntax error, unexpected token "public", expecting end of file in C:\Users\Sergei\PycharmProjects\eshop\core\Eshop.class.php:46
+24-10-2026 12:55:42 - Undefined constant "DB" in C:\Users\Sergei\PycharmProjects\eshop\core\init.php:42
+24-10-2026 12:55:42 - Undefined constant "DB" in C:\Users\Sergei\PycharmProjects\eshop\core\init.php:42
